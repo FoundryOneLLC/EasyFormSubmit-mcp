@@ -71,7 +71,7 @@ test('manifests, workflows, skills, and assets conform to SPEC §3.5 and Foundry
   assert.equal(pkg.license, 'MIT');
   assert.equal(pkg.type, 'module');
   assert.equal(pkg.mcpName, 'com.easyformsubmit/easyformsubmit');
-  assert.deepEqual(pkg.bin, { 'easyformsubmit-mcp': './bin/cli.mjs' });
+  assert.deepEqual(pkg.bin, { 'easyformsubmit-mcp': 'bin/cli.mjs' });
   assert.match(JSON.stringify(pkg.repository), /FoundryOneLLC\/easyformsubmit-mcp/);
 
   const server = JSON.parse(serverRaw) as {

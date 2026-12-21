@@ -7,7 +7,7 @@
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "easyformsubmit-mcp": "./bin/cli.mjs"
+    "easyformsubmit-mcp": "bin/cli.mjs"
   },
   "mcpName": "com.easyformsubmit/easyformsubmit",
   "homepage": "https://easyformsubmit.com/mcp-server",
