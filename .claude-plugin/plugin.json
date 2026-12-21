@@ -1,0 +1,23 @@
+{
+  "name": "easyformsubmit",
+  "displayName": "EasyFormSubmit",
+  "version": "1.0.0",
+  "description": "Create HTML/React contact form endpoints, configure spam protection & webhooks, and manage submissions via EasyFormSubmit MCP.",
+  "license": "MIT",
+  "author": {
+    "name": "EasyFormSubmit",
+    "email": "support@easyformsubmit.com",
+    "url": "https://easyformsubmit.com"
+  },
+  "repository": "https://github.com/FoundryOneLLC/easyformsubmit-mcp",
+  "homepage": "https://easyformsubmit.com/mcp-server",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/",
+  "keywords": [
+    "forms",
+    "contact-form",
+    "webhooks",
+    "spam-protection",
+    "mcp"
+  ]
+}

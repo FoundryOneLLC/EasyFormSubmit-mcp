@@ -1,0 +1,54 @@
+{
+  "name": "easyformsubmit-mcp",
+  "version": "1.0.0",
+  "description": "Stdio-to-Streamable-HTTP MCP proxy and OAuth 2.1 PKCE loopback bridge for EasyFormSubmit (https://easyformsubmit.com/mcp).",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "easyformsubmit-mcp": "./bin/cli.mjs"
+  },
+  "mcpName": "com.easyformsubmit/easyformsubmit",
+  "homepage": "https://easyformsubmit.com/mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FoundryOneLLC/easyformsubmit-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FoundryOneLLC/easyformsubmit-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "easyformsubmit",
+    "forms",
+    "contact-form",
+    "webhooks",
+    "oauth2",
+    "claude",
+    "cursor"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "skills",
+    "assets",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "server.json"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc -p tsconfig.test.json && node --test .test-dist/tests/*.test.js",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}

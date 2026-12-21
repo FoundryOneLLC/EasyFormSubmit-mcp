@@ -1,0 +1,52 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.easyformsubmit/easyformsubmit",
+  "title": "EasyFormSubmit",
+  "description": "Serverless HTML/React form backend: 300 free submissions/mo, 83 integrations, and 24 MCP tools.",
+  "version": "1.0.0",
+  "websiteUrl": "https://easyformsubmit.com/mcp-server",
+  "icons": [
+    {
+      "src": "https://easyformsubmit.com/assets/icon-64.png",
+      "mimeType": "image/png",
+      "sizes": ["64x64"]
+    },
+    {
+      "src": "https://easyformsubmit.com/assets/icon-128.png",
+      "mimeType": "image/png",
+      "sizes": ["128x128"]
+    },
+    {
+      "src": "https://easyformsubmit.com/assets/logo-512.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/FoundryOneLLC/easyformsubmit-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://easyformsubmit.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "easyformsubmit-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "EASYFORMSUBMIT_API_KEY",
+          "description": "Optional scoped fb_live_* API key (leave unset to authenticate interactively via OAuth 2.1)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

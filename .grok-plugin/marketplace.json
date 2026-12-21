@@ -1,0 +1,14 @@
+{
+  "name": "easyformsubmit",
+  "description": "HTML & React form backend, 300 free submissions/month, spam protection, webhooks, and 24 MCP tools.",
+  "category": "developer-tools",
+  "source": {
+    "type": "github",
+    "repo": "FoundryOneLLC/easyformsubmit-mcp",
+    "commit": "<replace-with-40-char-lowercase-git-sha-after-push>"
+  },
+  "mcpConfig": ".mcp.json",
+  "skills": [
+    "skills/easyformsubmit/SKILL.md"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "easyformsubmit-marketplace",
+  "owner": {
+    "name": "EasyFormSubmit",
+    "email": "support@easyformsubmit.com"
+  },
+  "plugins": [
+    {
+      "name": "easyformsubmit",
+      "source": "./",
+      "description": "EasyFormSubmit MCP server and implementation skill for HTML, React, Next.js, and Astro forms."
+    }
+  ]
+}

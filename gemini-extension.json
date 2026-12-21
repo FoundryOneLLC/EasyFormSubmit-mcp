@@ -1,0 +1,14 @@
+{
+  "name": "easyformsubmit",
+  "version": "1.0.0",
+  "description": "Create forms, generate HTML/React snippets, inspect submissions, and test webhooks with EasyFormSubmit.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "easyformsubmit": {
+      "httpUrl": "https://easyformsubmit.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

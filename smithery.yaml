@@ -1,0 +1,15 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      apiKey:
+        type: string
+        title: EasyFormSubmit API Key (Optional)
+        description: Optional fb_live_* API key from easyformsubmit.com/app/mcp (leave empty for OAuth 2.1).
+  commandFunction: |-
+    (config) => ({
+      command: 'npx',
+      args: ['-y', 'easyformsubmit-mcp'],
+      env: config.apiKey ? { EASYFORMSUBMIT_API_KEY: config.apiKey } : {}
+    })
