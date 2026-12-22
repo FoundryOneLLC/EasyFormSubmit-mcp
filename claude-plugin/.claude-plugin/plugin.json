@@ -1,7 +1,7 @@
 {
   "name": "easyformsubmit",
   "displayName": "EasyFormSubmit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Free form backend for websites and AI agents: create, update, and permanently delete HTML, React, and Next.js contact forms, send test emails, Slack messages, and webhooks, triage leads, and block spam (300 free/mo).",
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
@@ -13,8 +13,6 @@
   },
   "repository": "https://github.com/FoundryOneLLC/EasyFormSubmit-mcp",
   "homepage": "https://easyformsubmit.com/mcp-server",
-  "mcpServers": "./.mcp.json",
-  "skills": "./skills/",
   "keywords": [
     "forms",
     "contact-form",

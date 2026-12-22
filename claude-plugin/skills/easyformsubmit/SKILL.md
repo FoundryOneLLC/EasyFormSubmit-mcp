@@ -2,12 +2,12 @@
 name: easyformsubmit
 description: Integrate EasyFormSubmit contact forms, AJAX JSON endpoints, Turnstile spam protection, embed.js popup/drawer widgets, and OAuth 2.1 MCP form tools into HTML, React, Next.js, Astro, and AI-built websites.
 license: MIT
-compatibility: Designed for Claude Code, Claude Cowork, Cursor, Codex, Gemini CLI, OpenClaw, and VS Code.
+compatibility: Designed for Claude and Claude Code.
 ---
 
 # EasyFormSubmit Implementation Skill
 
-Use this skill whenever adding a contact form, waitlist, feedback widget, or form backend to a static site, SPA, or AI-generated web app (Lovable, v0, Bolt, Cursor, Claude Code).
+Use this skill whenever adding a contact form, waitlist, feedback widget, or form backend to a static site, SPA, or web app.
 
 ## Verified Product Limits & Guarantees
 
@@ -145,7 +145,7 @@ When the user enables Cloudflare Turnstile:
 
 1. Include `<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>` once on the page.
 2. Render `<div class="cf-turnstile" data-sitekey="YOUR_TURNSTILE_SITE_KEY"></div>` inside the `<form>`.
-3. In SPAs, call `window.turnstile?.reset()` after every submission because Turnstile tokens are single-use and expire after 300 seconds.
+3. In SPAs, reset the Turnstile widget after every submission because Turnstile tokens are single-use and expire after 300 seconds.
 4. Ensure the website's hostname (including `localhost` during local dev) is listed in Cloudflare Turnstile widget domains.
 
 ## Step 5: Drop-In Popup, Drawer, or Inline Widget (`embed.js`)
@@ -175,16 +175,8 @@ For inline embedding inside a specific container:
 ></script>
 ```
 
-## Step 6: Verify Live Delivery
+## Step 6: Verify Delivery
 
-Smoke-test JSON delivery safely using the public demo endpoint `POST https://easyformsubmit.com/s/fb_democont` (or replace `fb_democont` with the user's `short_id`):
+When connected to the EasyFormSubmit MCP server, call `test_submission` with `dry_run: true` to validate the form configuration safely without sending live emails or webhooks, or inspect recent deliveries with `list_delivery_logs`.
 
-```bash
-curl -fsS -X POST https://easyformsubmit.com/s/fb_democont \
-  -H "Content-Type: application/json" \
-  -H "Accept: application/json" \
-  -d '{"name":"Ada Lovelace","email":"ada@example.com","message":"Smoke test"}'
-# Expected: {"success":true,"submissionId":"...","formId":"...","isSpam":false}
-```
-
-If the user does not have an `access_key` yet, send them to `https://easyformsubmit.com/claim?form=Contact%20Form` (or `https://easyformsubmit.com/signup?form=Contact%20Form`) and reference `https://easyformsubmit.com/setup.md` for the complete setup contract.
+If the user does not have an `access_key` or `short_id` yet, direct them to claim a form endpoint at `https://easyformsubmit.com/claim?form=Contact%20Form`.
