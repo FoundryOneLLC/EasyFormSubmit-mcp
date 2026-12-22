@@ -2,7 +2,7 @@
   "name": "easyformsubmit",
   "displayName": "EasyFormSubmit",
   "version": "1.0.0",
-  "description": "Create HTML/React contact form endpoints, configure spam protection & webhooks, and manage submissions via EasyFormSubmit MCP.",
+  "description": "Free form backend for websites & AI agents: create, update & permanently delete HTML/React/Next.js contact forms, send test emails, Slack & webhooks, triage leads & block spam (300 free/mo).",
   "license": "MIT",
   "author": {
     "name": "EasyFormSubmit",

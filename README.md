@@ -87,6 +87,12 @@ All 24 tools declare MCP `title`, `annotations` (`readOnlyHint`, `destructiveHin
 | **`write` (10 tools)** | `create_form`, `update_form`, `update_form_schema`, `update_submission_status`, `mark_submission_spam`, `bulk_update_submissions`, `configure_integration`, `test_integration`, `replay_webhook`, `test_submission` |
 | **`admin` (2 tools)** | `delete_form`, `delete_submission` |
 
+### What Actions This Plugin Can Send, Modify, or Permanently Delete
+
+- **Send external requests and messages:** `test_integration` sends live HTTP test payloads to your configured webhooks, Slack, Discord, Telegram, or third-party endpoints; `replay_webhook` re-sends previously logged webhook deliveries; `test_submission` defaults to `dry_run: true` (no sends or writes) but can send live submissions, notification emails, and webhooks when `dry_run: false`.
+- **Modify forms, integrations, and submissions:** `create_form`, `update_form`, `update_form_schema`, `configure_integration` (enable, update, or disconnect integrations), `update_submission_status`, `mark_submission_spam`, and `bulk_update_submissions`.
+- **Permanently delete data (requires `admin` OAuth scope):** `delete_form` permanently deletes a form and all its submissions, attachments, delivery logs, and integrations; `delete_submission` permanently deletes a submission and its attachments.
+
 - **Optional `recipient_email` on `create_form`:** `create_form` requires only `name`; `recipient_email` is optional and defaults to the authenticated account email.
 - **MCP Prompts (`prompts/list`, `prompts/get`):** Includes 3 built-in workflow prompts (`create-contact-form`, `triage-unread-leads`, `migrate-form-backend`) alongside the exact 24 tools.
 - **Auth & Discovery:** `initialize`, `tools/list`, `resources/list`, `prompts/list`, `prompts/get`, `tools/call`, and `easyformsubmit://forms` require OAuth 2.1 (`Bearer` access token) or API key (`Bearer fb_live_...`) authentication (`401` with `WWW-Authenticate` to `/.well-known/oauth-protected-resource/mcp` when unauthenticated). Unauthenticated public discovery is served at `GET /.well-known/mcp/server-card.json` and `GET /.well-known/mcp.json` (and static documentation resources `easyformsubmit://docs/quickstart`, `easyformsubmit://docs/options`).
