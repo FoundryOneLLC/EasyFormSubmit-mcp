@@ -129,7 +129,7 @@ test('manifests, workflows, skills, and assets conform to SPEC §3.5 and Foundry
 
   const glama = JSON.parse(glamaRaw) as { $schema: string; maintainers: string[] };
   assert.equal(glama.$schema, 'https://glama.ai/mcp/schemas/server.json');
-  assert.deepEqual(glama.maintainers, ['isharaUU']);
+  assert.deepEqual(glama.maintainers, ['IsharaUU']);
 
   assert.match(smitheryRaw, /startCommand:/);
   assert.match(smitheryRaw, /type:\s*stdio/);
@@ -170,9 +170,10 @@ test('manifests, workflows, skills, and assets conform to SPEC §3.5 and Foundry
   assert.equal(mcpJson.mcpServers.easyformsubmit.type, 'http');
   assert.equal(mcpJson.mcpServers.easyformsubmit.url, 'https://easyformsubmit.com/mcp');
 
-  const grok = JSON.parse(grokRaw) as { name: string; source: { repo: string } };
+  const grok = JSON.parse(grokRaw) as { name: string; source: { repo: string; commit: string } };
   assert.equal(grok.name, 'easyformsubmit');
   assert.equal(grok.source.repo, 'FoundryOneLLC/easyformsubmit-mcp');
+  assert.match(grok.source.commit, /^[0-9a-f]{40}$/);
 
   assert.match(ciYml, /npm ci/);
   assert.match(ciYml, /npm test/);

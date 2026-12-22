@@ -5,7 +5,7 @@
   "source": {
     "type": "github",
     "repo": "FoundryOneLLC/easyformsubmit-mcp",
-    "commit": "<replace-with-40-char-lowercase-git-sha-after-push>"
+    "commit": "482d4cdcb5161d564c523cd98faf304d708a82fc"
   },
   "mcpConfig": ".mcp.json",
   "skills": [
