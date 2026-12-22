@@ -1,7 +1,9 @@
 # EasyFormSubmit MCP (`easyformsubmit-mcp`)
 
-[![Glama MCP Server](https://glama.ai/mcp/servers/FoundryOneLLC/easyformsubmit-mcp/badges/score.svg)](https://glama.ai/mcp/servers/FoundryOneLLC/easyformsubmit-mcp)
+[![Glama MCP Server](https://glama.ai/mcp/servers/FoundryOneLLC/EasyFormSubmit-mcp/badge)](https://glama.ai/mcp/servers/FoundryOneLLC/EasyFormSubmit-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+> **Inspect & Verify on Glama:** View our [Glama MCP Server listing](https://glama.ai/mcp/servers/FoundryOneLLC/EasyFormSubmit-mcp) or [Glama Connector](https://glama.ai/mcp/connectors/com.easyformsubmit/easyformsubmit) to browse all 24 tools, check the quality score, and test live with [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 Official MIT-licensed companion repository, stdio-to-Streamable-HTTP MCP proxy, and portable agent skill for **[EasyFormSubmit](https://easyformsubmit.com/mcp-server)** (`https://easyformsubmit.com/mcp`).
 
