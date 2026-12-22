@@ -138,16 +138,18 @@ export async function saveStoredTokens(
 
 function tryOpenBrowser(url: string): void {
   try {
+    let child;
     if (process.platform === 'darwin') {
-      const child = spawn('open', [url], { detached: true, stdio: 'ignore' });
-      child.unref();
+      child = spawn('open', [url], { detached: true, stdio: 'ignore' });
     } else if (process.platform === 'win32') {
-      const child = spawn('cmd', ['/c', 'start', '', url], { detached: true, stdio: 'ignore' });
-      child.unref();
+      child = spawn('cmd', ['/c', 'start', '', url], { detached: true, stdio: 'ignore' });
     } else {
-      const child = spawn('xdg-open', [url], { detached: true, stdio: 'ignore' });
-      child.unref();
+      child = spawn('xdg-open', [url], { detached: true, stdio: 'ignore' });
     }
+    child.on('error', () => {
+      // Non-fatal in headless containers without xdg-open; URL is printed to stderr.
+    });
+    child.unref();
   } catch {
     // Non-fatal: the URL is always printed to stderr
   }
