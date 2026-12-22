@@ -48,7 +48,7 @@
     "prepublishOnly": "npm test && npm run build"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
+    "@types/node": "^26.6.12",
     "typescript": "^5.8.0"
   }
 }
